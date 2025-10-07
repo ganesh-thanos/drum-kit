@@ -1,0 +1,20 @@
+:root{
+    --background:#091921;
+    --text : #00fff1;
+}
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    background: var(--background);
+}
+.container{
+    padding: 10px;
+    min-height: 90vh;
+    margin: 3vh auto;
+    box-shadow: inset 2px 2px 5px var(--text),inset -2px -2px 5px var(--text);
+    border-radius: 7px;
+}
