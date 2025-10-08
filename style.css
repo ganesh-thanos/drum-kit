@@ -18,3 +18,10 @@ body{
     box-shadow: inset 2px 2px 5px var(--text),inset -2px -2px 5px var(--text);
     border-radius: 7px;
 }
+.title{
+    margin: 20px 0;
+    font-size: 4rem;
+    font-weight: bolder;
+    opacity: 0.9;
+    color: var(--text);
+}
